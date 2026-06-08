@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обезьянка</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        h1 {
+            color: white;
+            margin: 30px 0;
+            font-size: 42px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .nav {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .nav a {
+            color: white;
+            text-decoration: none;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 12px 25px;
+            margin: 0 10px;
+            border-radius: 25px;
+            font-size: 18px;
+            transition: all 0.3s;
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            display: inline-block;
+        }
+
+        .nav a:hover {
+            background: rgba(255, 255, 255, 0.4);
+            transform: translateY(-2px);
+        }
+
+        .nav a.active {
+            background: white;
+            color: #f5576c;
+            font-weight: bold;
+        }
+
+        .monkey-card {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .monkey-image {
+            font-size: 200px;
+            margin: 20px 0;
+            animation: bounce 1s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .monkey-card img {
+            width: 100%;
+            max-width: 500px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+
+        .monkey-card img:hover {
+            transform: scale(1.02);
+        }
+
+        .monkey-card h2 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+
+        .monkey-card p {
+            color: #666;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        .fun-fact {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 8px;
+            text-align: left;
+        }
+
+        .fun-fact h3 {
+            color: #856404;
+            margin-bottom: 5px;
+        }
+
+        .fun-fact p {
+            color: #856404;
+            font-size: 16px;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 28px;
+            }
+            
+            .nav a {
+                display: block;
+                margin: 10px auto;
+                max-width: 250px;
+            }
+            
+            .monkey-image {
+                font-size: 120px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🐒 Страница с обезьяной</h1>
+        
+        <div class="nav">
+            <a href="index.html">📋 Главная</a>
+            <a href="monkey.html" class="active">🐒 Обезьяна</a>
+        </div>
+        
+        <div class="monkey-card">
+            <!-- Большой эмодзи обезьяны (точно работает!) -->
+            <div class="monkey-image">🐵</div>
+            
+            <h2>🐵 Знакомьтесь, это Чита!</h2>
+            <p>Этот забавный примат любит бананы и веселиться целыми днями! Обезьяны — одни из самых умных животных на планете.</p>
+            
+            <div class="fun-fact">
+                <h3>🌟 Интересный факт:</h3>
+                <p>Обезьяны используют инструменты! Некоторые виды используют палки, чтобы доставать насекомых, и камни, чтобы разбивать орехи.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
